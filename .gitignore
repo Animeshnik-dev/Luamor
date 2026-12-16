@@ -1,0 +1,13 @@
+node_modules/
+package-lock.json
+# Local runtime data (build registry, keys, sessions) must never be committed.
+data/
+*.log
+# Scratch files used while developing the website shell.
+.preview-server.js
+.premium-preview.js
+.debug-server.js
+image-search/
+
+# Local UI preview (generated, not part of the app)
+.ui-preview/
